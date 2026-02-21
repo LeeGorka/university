@@ -30,6 +30,7 @@ namespace WinFormsApp1
             int number;
             if (int.TryParse(text, out number))
             {
+                timer.Enabled = true;
                 timer.Interval = number;
                 textBox1.Clear();
             }
